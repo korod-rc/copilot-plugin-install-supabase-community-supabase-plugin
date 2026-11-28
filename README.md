@@ -1,0 +1,1 @@
+# copilot-plugin-install-supabase-community-supabase-plugin
